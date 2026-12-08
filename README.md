@@ -16,17 +16,17 @@
 ### 👴 어르신(피보호자) 메인 및 복약 확인
 | 메인 화면 (오늘의 복약) | 수동 측정 결과 |
 | :---: | :---: |
-| <img src="../images/senior_main.png" width="280" /> | <img src="../images/manual_check.png" width="280" /> |
+| <img src=".../assets/images/senior_main.png" width="280" /> | <img src="../images/manual_check.png" width="280" /> |
 | 큰 글씨·카드형 UI로 당일 복약 일정 확인 | 약통 칸별 약 유무 즉시 스캔 및 상태 표시 |
 
 ### 👨‍👩‍👧 보호자 모니터링 및 복약 통계
 | 보호자 대시보드 | 주간 복약 달성률 통계 |
 | :---: | :---: |
-| <img src="../images/protector_main.png" width="280" /> | <img src="../images/stats.png" width="280" /> |
+| <img src=".../assets/images/protector_main.png" width="280" /> | <img src="../images/stats.png" width="280" /> |
 | 피보호자 복약 여부·약통 배터리·연결 상태 확인 | 일별·주별 복약 이행률 막대 그래프 시각화 |
 
 ### 🤖 AI 약품 검색 및 복약 상담
 | AI 약품 식별 및 등록 | AI 복약 상담 챗봇 |
 | :---: | :---: |
-| <img src="../images/ai_search.png" width="280" /> | <img src="../images/ai_chat.png" width="280" /> |
+| <img src=".../assets/images/ai_search.png" width="280" /> | <img src="../images/ai_chat.png" width="280" /> |
 | 제형·색상·각인 기반 약품 검색 및 일정 등록 | Gemini API 기반 복약 질의응답 및 일자별 요약 |
