@@ -1,45 +1,34 @@
-# Smart Pillbox
-팀원로고
-## 프로젝트 개요
-<p>
-  <img src="https://github.com/user-attachments/assets/ff4d27d6-0257-44c6-8cd6-1bca753e1df4" width="48%">
-  <img src="https://github.com/user-attachments/assets/09dc3c69-dc12-4d36-9ba3-32d960942be2" width="48%">
-</p>
-<p>
-  <img src="https://github.com/user-attachments/assets/1e603f2b-d52a-4cef-b9d5-5837d3c2baf1" width="48%">
-</p>
+# 📱 지켜약 애플리케이션 화면 및 작동 방식
 
-## 프로젝트 소개
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/00311d5a-f755-4543-ad78-261a7320c819" width="85%"/>
-</p>
+> **역할별 맞춤형 UI(어르신 / 보호자)**와 **스마트 약통·AI 연동 동작 흐름**을 정리한 문서입니다.
 
-## 🛠️ 개발 환경
+---
 
-- **Front-end** : Expo (React Native)
-- **Back-end** : Spring Boot, Node.js
-- **Database** : MySQL
-- **Service** : Firebase
-- **Design** : Figma
+## 1. 전체 작동 방식 (System Flow)
 
+1. **복약 일정 등록:** 앱에서 약품명, 복용량, 알람 시각, 약통 칸(1~3번)을 등록하면 MySQL(`medicines_settings`)에 저장됩니다.
+2. **복약 알림 및 감지:** 설정 시각이 되면 앱 푸시 알림(FCM)과 약통 LED·부저가 동시에 작동합니다. 사용자가 약을 꺼내면 IR 센서가 변화를 감지해 JSON으로 서버에 전송합니다.
+3. **실시간 DB 반영 및 통계:** Node.js 서버가 센서 데이터를 `pillbox_status_logs`와 `pillbox_intake_logs`에 기록하고, 앱의 복약 현황 및 주간 달성률 그래프를 갱신합니다.
+4. **수동 측정 (`user_check`):** 앱에서 수동 측정을 요청하면 ESP32가 즉시 약통 칸을 스캔해 현재 약 유무를 반환합니다.
 
+---
 
-## 프로젝트
-시스템 구성도
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/3f6d4eb8-97f4-491d-bd4c-5c64fbb99c43" width="85%"/>
+## 2. 주요 화면 안내
 
-</p>
-<p>
-SQL (이미지 추가 예정) / Firebase (이미지 추가 예정)
-</p>
+### 👴 어르신(피보호자) 메인 및 복약 확인
+| 메인 화면 (오늘의 복약) | 수동 측정 결과 |
+| :---: | :---: |
+| <img src="../images/senior_main.png" width="280" /> | <img src="../images/manual_check.png" width="280" /> |
+| 큰 글씨·카드형 UI로 당일 복약 일정 확인 | 약통 칸별 약 유무 즉시 스캔 및 상태 표시 |
 
-## 주요기능
+### 👨‍👩‍👧 보호자 모니터링 및 복약 통계
+| 보호자 대시보드 | 주간 복약 달성률 통계 |
+| :---: | :---: |
+| <img src="../images/protector_main.png" width="280" /> | <img src="../images/stats.png" width="280" /> |
+| 피보호자 복약 여부·약통 배터리·연결 상태 확인 | 일별·주별 복약 이행률 막대 그래프 시각화 |
 
-## ?
-팀원 소개
-프로젝트 계획서 ppt
-프로젝트 최종 발표 ppt
-시연 영상 
-느낀점
-코드
+### 🤖 AI 약품 검색 및 복약 상담
+| AI 약품 식별 및 등록 | AI 복약 상담 챗봇 |
+| :---: | :---: |
+| <img src="../images/ai_search.png" width="280" /> | <img src="../images/ai_chat.png" width="280" /> |
+| 제형·색상·각인 기반 약품 검색 및 일정 등록 | Gemini API 기반 복약 질의응답 및 일자별 요약 |
