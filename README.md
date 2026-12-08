@@ -78,7 +78,7 @@
 - **Hardware (IoT):** ESP32, IR(적외선) 센서, LED, 부저, USB Serial(UART 115,200 bps) + JSON 통신
 
 - [**하드웨어 설계 및 모듈 명세서**](./hardware/README.md)
-- [**애플리케이션 화면 및 작동 방식 안내**](./app/README.md)
+- [**애플리케이션 화면 및 작동 방식 안내**]([./app/README.md](https://github.com/team-8080/team-8080/blob/App/README.md))
 
 ### 데이터베이스 ERD
 <div align="center">
