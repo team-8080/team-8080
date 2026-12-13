@@ -110,4 +110,5 @@
 ## 📁 7. 프로젝트 산출물 및 시연 영상
 
 - [**프로젝트 최종 발표 PPT**](./ppt/지켜약%20최종발표.pptx)
-- [**시연 동영상 (YouTube)**](https://www.youtube.com/) *(링크 업데이트 예정)*
+- [**시연 동영상 (YouTube)**]([https://www.youtube.com/](https://youtu.be/w1iBMLeKnaQ?si=B0nbrV7Usq3Wi1FR))
+  
