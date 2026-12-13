@@ -110,5 +110,5 @@
 ## 📁 7. 프로젝트 산출물 및 시연 영상
 
 - [**프로젝트 최종 발표 PPT**](./ppt/지켜약%20최종발표.pptx)
-- [**프로젝트 논문 hwp**](./ppt/지켜약%20졸업논문.hwp)
+- [**프로젝트 논문 (PDF 보기)**](./ppt/지켜약%20졸업논문.pdf)
 - [**시연 동영상 (YouTube)**](https://youtu.be/w1iBMLeKnaQ?si=B0nbrV7Usq3Wi1FR)
