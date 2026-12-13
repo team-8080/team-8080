@@ -1,4 +1,4 @@
-![:8080 Banner](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250§ion=header&text=:8080&fontSize=140&fontColor=ffffff)
+![:8080 Banner](https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=:8080&fontSize=140&fontColor=ffffff)
 
 <div align="center">
   <br>
